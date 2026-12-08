@@ -1,0 +1,15 @@
+========================================
+          HOSTEL MANAGEMENT SYSTEM      
+               FEE RECEIPT              
+========================================
+
+Receipt No:  21
+Date:        2026-04-30 03:36:35.0
+Student:     Diya Benny (ID: 2832)
+Description: Initial Hostel Fee
+Amount Paid: $500.0
+Status:      PAID
+
+========================================
+     Thank you for your payment!        
+========================================

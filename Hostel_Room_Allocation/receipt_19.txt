@@ -1,0 +1,15 @@
+========================================
+          HOSTEL MANAGEMENT SYSTEM      
+               FEE RECEIPT              
+========================================
+
+Receipt No:  19
+Date:        2026-04-30 03:17:58.0
+Student:     Nandana Dinesh (ID: 2648)
+Description: Initial Hostel Fee
+Amount Paid: $500.0
+Status:      PAID
+
+========================================
+     Thank you for your payment!        
+========================================

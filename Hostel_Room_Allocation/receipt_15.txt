@@ -1,0 +1,15 @@
+========================================
+          HOSTEL MANAGEMENT SYSTEM      
+               FEE RECEIPT              
+========================================
+
+Receipt No:  15
+Date:        2026-04-29 19:39:11.0
+Student:     mariet sunny (ID: 2077)
+Description: Initial Hostel Fee
+Amount Paid: $500.0
+Status:      PAID
+
+========================================
+     Thank you for your payment!        
+========================================

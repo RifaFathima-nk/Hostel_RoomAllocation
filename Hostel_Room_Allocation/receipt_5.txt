@@ -1,0 +1,15 @@
+========================================
+          HOSTEL MANAGEMENT SYSTEM      
+               FEE RECEIPT              
+========================================
+
+Receipt No:  5
+Date:        2026-04-24 06:47:21.0
+Student:     Rifa Fathima N K (ID: 389)
+Description: N/A
+Amount Paid: $500.0
+Status:      PAID
+
+========================================
+     Thank you for your payment!        
+========================================
